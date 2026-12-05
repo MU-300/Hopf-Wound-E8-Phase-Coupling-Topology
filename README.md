@@ -58,7 +58,7 @@ In this architecture, the boundary limit $(P_1, P_2) = (0, 1)$ is never a termin
 ### 1.1 Abandoning Continuous Spacetime and Metric Rulers: Summary of the Discrete Algebraic Framework
 **1.1 連続時空と計量基準の放棄：離散代数フレームワークの総括**
 
-Standard frameworks in modern physics and computer science implicitly presuppose a continuous time parameter $t \in \mathbb{R}$ and a local metric tensor $g_{\mu\nu}$ to measure intervals. In contrast, the preceding eight architectures in this project (Repositories 0 through 7) have demonstrated that physical hierarchies and information processing can be formulated without continuous clocks or metric rulers, governed instead by a single discrete algebraic mechanism: **Orthogonal Projective Decomposition** operating under a fundamental cyclic frame rate $C_n$:
+Standard frameworks in modern physics and computer science implicitly presuppose a continuous time parameter $t \in \mathbb{R}$ and a local metric tensor $g_{\mu\nu}$ to measure intervals. In contrast, the preceding architectures in this project have demonstrated that physical hierarchies and information processing can be formulated without continuous clocks or metric rulers, governed instead by a single discrete algebraic mechanism: **Orthogonal Projective Decomposition** operating under a fundamental cyclic frame rate $C_n$:
 
 $$P_1 + P_2 = 1, \qquad P_1 P_2 = P_2 P_1 = 0, \qquad P_i^2 = P_i \quad (i \in \{1, 2\})$$
 
@@ -66,7 +66,7 @@ Here, the operators $P_1$ and $P_2$ execute mutually orthogonal, complementary a
 * **$P_1$ (Principal Ideal Condensation):** Condenses and locks system symmetry into a closed invariant subspace (a *Zero-Seat*), generating discrete structure, mass, and coherent information carriers.
 * **$P_2$ (Orthogonal Exhaust & Structural Apoptosis):** Ejects incompatible degrees of freedom, non-commutative ordering residues, and asynchronous components into the orthogonal complement, preserving global structural consistency.
 
-現代物理学および計算機科学の標準的な枠組みは、連続的な時間パラメータ $t \in \mathbb{R}$ と、局所的な距離を測る計量テンソル $g_{\mu\nu}$ の存在を暗黙の前提としている。これに対し、本プロジェクトがこれまでに展開してきた8つのアーキテクチャ（第0編〜第7編）は、連続時計も計量定規も一切仮定せず、基本離散周期 $C_n$ （有限巡回群のフレームレート）のもとで作動するただ一つの離散代数メカニズム——**直交射影分解（Orthogonal Projective Decomposition）**——のみによって宇宙の階層構造と情報処理が記述可能であることを示してきた。ここで演算子 $P_1$ と $P_2$ は、系の対称性を閉じた不変部分空間（ゼロシート）へ凝縮・固定する作用（ $P_1$ ）と、位相ロックに適合しない余剰自由度や非同期成分を直交補空間へ排出する作用（ $P_2$ ：構造的アポトーシス）という相補的な役割を担う。
+現代物理学および計算機科学の標準的な枠組みは、連続的な時間パラメータ $t \in \mathbb{R}$ と、局所的な距離を測る計量テンソル $g_{\mu\nu}$ の存在を暗黙の前提としている。これに対し、本プロジェクトがこれまでに展開してきたアーキテクチャは、連続時計も計量定規も一切仮定せず、基本離散周期 $C_n$ （有限巡回群のフレームレート）のもとで作動するただ一つの離散代数メカニズム——**直交射影分解（Orthogonal Projective Decomposition）**——のみによって宇宙の階層構造と情報処理が記述可能であることを示してきた。ここで演算子 $P_1$ と $P_2$ は、系の対称性を閉じた不変部分空間（ゼロシート）へ凝縮・固定する作用（ $P_1$ ）と、位相ロックに適合しない余剰自由度や非同期成分を直交補空間へ排出する作用（ $P_2$ ：構造的アポトーシス）という相補的な役割を担う。
 
 ---
 
