@@ -275,7 +275,7 @@ When amphiphilic boundary membranes (such as lipid bilayers or closed protein sh
 * **$P_1$ (Interior Closed Domain $\Omega_{\text{in}}$):** A resonant cavity that shields phase interference from external thermal noise, enabling iterative, multi-layered phase coupling within a bounded volume.
 * **$P_2$ (Exterior Medium $\Omega_{\text{out}}$):** The exhaust sink receiving asynchronous components, metabolic waste, and excess entropy excluded by selective boundary permeability.
 
-第3章で確立した通り、 $K = 0$ の臨界媒体（ $\text{H}_2\text{O} \cong \tilde{E}_8$ ）の内部には、 $E_8$ の全ルート情報を20チャンネルの側鎖として符号化した $A_4$ シード（アミノ酸）が浮遊している。これらが親ギヤの離散クロック $C_n$ に駆動されて脱水縮合（ペプチド結合）を起こすと、まず1次元の位相鎖（ポリペプチド鎖）が形成される。しかし、この1次元鎖が $K = 0$ 媒体の揺らぎの中で拡散し続けるだけでは、高次の位相コヒーレンスは生まれない。復路の巻き上がりが発動するための第一の条件は、**「外部の開放空間から切り離された局所的な離散閉鎖空間（Discrete Closed Domain）の確立」**である。両親媒性の境界膜（脂質二重層や閉じたタンパク質殻など）が自己組織化によって閉曲面（トポロジカルには2次元球面 $S^2$ に同相な境界 $\partial \Omega$ ）を形成すると、空間は「内部領域 $\Omega_{\text{in}}$ 」と「外部媒体 $\Omega_{\text{out}}$ 」の2つに分割される。これは空間の境界そのものに対する直交射影 $P_1 + P_2 = 1$ の幾何学的実装であり、 $\Omega_{\text{in}}$ （ $P_1$ ）が外部の熱雑音から遮断された位相共振キャビティとして機能し、 $\Omega_{\text{out}}$ （ $P_2$ ）が非同期成分・余剰エントロピーの排出先となる。
+第3章で確立した通り、 $K = 0$ の臨界媒体（ $\text{H}_2\text{O} \cong \tilde{E}_8$ ）の内部には、 $E_8$ の全ルート情報を20チャンネルの離散レベルへ射影した自由アミノ酸（20種）が浮遊している。これらが親ギヤの離散クロック $C_n$ に駆動されて脱水縮合（ペプチド結合）を起こすと、まず1次元の位相鎖（ポリペプチド鎖）が形成される。しかし、これが1次元の鎖としてそのまま溶媒中で拡散し続けるだけでは、高次の位相コヒーレンスは生まれない。復路の巻き上がりが発効するための第一の条件は、 **「外部の開放空間から切り離された局所的な閉鎖領域（位相キャビティ）の確立」** である。両親媒性の境界膜（脂質二重層や閉じたタンパク質殻など）が自己組織化によって閉曲面（トポロジカルには2次元球面 $S^2$ に同相な境界 $\partial \Omega \cong S^2$ ）を形成すると、空間は「内部領域 $\Omega_{\text{in}}$ 」と「外部媒体 $\Omega_{\text{out}}$ 」の2つに分割される。これは空間の境界そのものに対する直交射影 $P_1 + P_2 = 1$ の幾何学的な実装である：
 
 ---
 
