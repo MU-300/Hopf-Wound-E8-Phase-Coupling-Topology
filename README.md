@@ -433,9 +433,15 @@ Across every scale, these two concise projection axioms drive a self-similar dua
 
 Together, all nine architectures in this project form a **complete, self-similar Cosmological-Algebraic Loop** linking four sequential phases into a closed cycle:
 
-$$\begin{aligned}
-\underbrace{E_8 \xrightarrow{P_1+P_2=1} H_4  (K \lt 0)  \oplus A_4}_{\text{I. Outbound: Orthogonal Projective Reduction (Repos 0–7)}} \;\longrightarrow\; \underbrace{\text{H}_2\text{O} \cong \tilde{E}_8 \; (K=0) \;\otimes\; \text{Amino Acids} \cong A_4}_{\text{II. Turning Point: Critical Condensation of } P_2\text{ Residues}} \;\longrightarrow\; \underbrace{S^1 \hookrightarrow S^3 \to S^2 \;\leadsto\; S^7}_{\text{III. Return: Hopf Fibration Winding}} \;\longrightarrow\; \underbrace{\text{Local Finite } E_8 \; (P_1) \oplus \text{Boundary Exhaust } (P_2)}_{\text{IV. Local } E_8\text{ Re-Emergence & Impedance Matching}}
-\end{aligned}$$
+$$
+\underbrace{E_8 \xrightarrow{P_1+P_2=1} H_4 (K \lt 0) \oplus A_4}_{\text{I. Outbound: Orthogonal Projective Reduction (Repos 0–7)}}
+\quad \Longrightarrow \quad
+\underbrace{\text{H}_2\text{O} \cong \tilde{E}_8 \; (K=0) \;\otimes\; \text{Amino Acids} \cong A_4}_{\text{II. Turning Point: Critical Condensation of } P_2\text{ Residues}}
+\quad \Longrightarrow \quad
+\underbrace{S^1 \hookrightarrow S^3 \to S^2 \;\leadsto\; S^7}_{\text{III. Return: Hopf Fibration Winding}}
+\quad \Longrightarrow \quad
+\underbrace{\text{Local Finite } E_8 \; (P_1) \oplus \text{Boundary Exhaust } (P_2)}_{\text{IV. Local } E_8\text{ Re-Emergence and Impedance Matching}}
+$$
 
 
 1. **Outbound Path (Orthogonal Projective Reduction, Repositories 0–7):**
